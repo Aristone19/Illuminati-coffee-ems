@@ -1,0 +1,168 @@
+:root {
+  --espresso: #4e342e;
+  --mocha: #795548;
+  --caramel: #ffb74d;
+  --cream: #f5f5dc;
+  --white: #fff;
+  --font: 'League Spartan', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--espresso);
+}
+
+/* Header */
+header {
+  background-color: var(--espresso);
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+header h2 {
+  font-weight: 700;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+  color: var(--caramel);
+}
+
+.logout {
+  background: var(--caramel);
+  padding: 6px 14px;
+  border-radius: 8px;
+  color: var(--espresso);
+}
+
+/* Login Page */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+}
+
+.login-container {
+  background-color: rgba(255,255,255,0.9);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  width: 320px;
+}
+
+.login-container h1 {
+  color: var(--espresso);
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: var(--mocha);
+  margin-bottom: 20px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid var(--mocha);
+  border-radius: 8px;
+}
+
+.login-container button {
+  width: 100%;
+  background-color: var(--espresso);
+  color: var(--white);
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: var(--caramel);
+  color: var(--espresso);
+}
+
+/* Dashboard & Pages */
+main {
+  padding: 40px;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: var(--mocha);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+table th {
+  background-color: var(--mocha);
+  color: var(--white);
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f3ee;
+}
+
+/* Buttons */
+button {
+  background-color: var(--espresso);
+  color: var(--white);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--caramel);
+  color: var(--espresso);
+}
+
+.add-employee {
+  background-color: var(--caramel);
+  color: var(--espresso);
+  margin-bottom: 15px;
+}
